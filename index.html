@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conditional Statement</title>
+</head>
+<body>
+    <h2 style="color:darkgoldenrod;font-style: normal;font-weight: bolder;font-family: cursive;font-size: 40px;text-decoration: underline;">Small Greetings make the Day of a person</h2>
+    <p style="color: crimson;font-style: normal;font-weight: bolder;font-family: cursive;font-size: 35px;text-decoration: underline;">Hello,Nice to meet you......How are you <code>Sir?</code></p>
+    <button onclick="myFunction()"style="background-color: lightblue;font-family: Arial, sans-serif;font-size: 35px;">Click Me</button>
+    <p id="Hour" style="color: brown;font-family: cursive;font-weight: bolder;font-size: 40px;font-display: swap;"></p>
+    <p id="Greeting" style="color: darkgreen;font-family: 'Times New Roman', serif;font-size: 40px;text-decoration: underline;font-display: fallback;"></p>
+    <script>
+function myFunction() {
+  var today = new Date();
+  var hour = today.getHours();
+  var greeting;
+
+  if (hour < 12) {
+    greeting = "Good morning Sir......Have a Great Day!";
+  } else if (hour < 18) {
+    greeting = "Good afternoon Sir!";
+  } else {
+    greeting = "Good Night Sir!";
+  }
+
+  document.getElementById("Hour").innerHTML = "Current Hour: " + hour;
+  document.getElementById("Greeting").innerHTML = greeting;
+}
+    </script>
+</body>
+</html>
